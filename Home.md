@@ -36,9 +36,9 @@ public interface TestRouter {
 ```
 Antipyretic.get().create(Service.class, context).loadPage(Object... params);
 ```
-
+```
 Antipyretic.get().create(Service.class, fragment).open();
-
+```
 
 ##### uri默认会去查找manifest里注册的，如果找不到就去路由表RoutingTable（自动生成的一个类）查找对应的页面
 ##### 传递的参数、路由表 由 编译时注解 自动注入
